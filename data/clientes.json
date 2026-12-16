@@ -118,5 +118,11 @@
     "nombre": "NKD",
     "externa": true,
     "comision": 0.005
+  },
+  {
+    "id": "FANTA",
+    "nombre": "SONY",
+    "externa": false,
+    "comision": 0.008
   }
 ]
