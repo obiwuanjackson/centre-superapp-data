@@ -191,5 +191,31 @@
     "after": null,
     "id": "aud_1797458542123_o415ly",
     "ts": "2026-12-16T22:02:22.123Z"
+  },
+  {
+    "user": "admin",
+    "module": "operaciones",
+    "action": "create",
+    "recordId": "op_1797458579221_dgk7qo",
+    "before": null,
+    "after": {
+      "clienteId": "FANTA",
+      "canalId": "ARIEL",
+      "codigo": "2",
+      "pagoUSD": 56000,
+      "estado": "Con recibo",
+      "fecha": "2026-12-16",
+      "pagadorId": "OTC",
+      "flujo": "Propia",
+      "tipoOperacion": "USDT",
+      "createdBy": "admin",
+      "id": "op_1797458579221_dgk7qo",
+      "createdAt": "2026-12-16T22:02:59.221Z",
+      "comisionClienteSnapshot": 0.008,
+      "comisionPagadorSnapshot": 0,
+      "comisionCanalSnapshot": 0.00425
+    },
+    "id": "aud_1797458580644_2irj1v",
+    "ts": "2026-12-16T22:03:00.644Z"
   }
 ]
