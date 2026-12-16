@@ -13,5 +13,25 @@
     },
     "id": "aud_1797458205630_3u00qf",
     "ts": "2026-12-16T21:56:45.630Z"
+  },
+  {
+    "user": "admin",
+    "module": "clientes",
+    "action": "update",
+    "recordId": "FANTA",
+    "before": {
+      "id": "FANTA",
+      "nombre": "SONY",
+      "externa": false,
+      "comision": 0.008
+    },
+    "after": {
+      "id": "FANTA",
+      "nombre": "SONY",
+      "externa": false,
+      "comision": 0.008
+    },
+    "id": "aud_1797458207924_tosqlm",
+    "ts": "2026-12-16T21:56:47.924Z"
   }
 ]
