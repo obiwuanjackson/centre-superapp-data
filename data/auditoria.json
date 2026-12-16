@@ -217,5 +217,23 @@
     },
     "id": "aud_1797458580644_2irj1v",
     "ts": "2026-12-16T22:03:00.644Z"
+  },
+  {
+    "user": "admin",
+    "module": "pagadores",
+    "action": "update",
+    "recordId": "OTC",
+    "before": {
+      "id": "OTC",
+      "nombre": "OTC",
+      "comision": 0
+    },
+    "after": {
+      "id": "OTC",
+      "nombre": "OTC",
+      "comision": 0.002
+    },
+    "id": "aud_1797459077270_n9hyo9",
+    "ts": "2026-12-16T22:11:17.270Z"
   }
 ]
