@@ -94,5 +94,47 @@
     },
     "id": "aud_1797458319573_41kzrb",
     "ts": "2026-12-16T21:58:39.573Z"
+  },
+  {
+    "user": "admin",
+    "module": "operaciones",
+    "action": "update",
+    "recordId": "op_1797458318183_lxvtsw",
+    "before": {
+      "clienteId": "FANTA",
+      "canalId": "FANTA",
+      "codigo": "2",
+      "pagoUSD": 56000,
+      "estado": "Con recibo",
+      "fecha": "2026-12-16",
+      "pagadorId": "OTC",
+      "flujo": "Propia",
+      "tipoOperacion": "USDT",
+      "createdBy": "admin",
+      "id": "op_1797458318183_lxvtsw",
+      "createdAt": "2026-12-16T21:58:38.183Z",
+      "comisionClienteSnapshot": 0.008,
+      "comisionPagadorSnapshot": 0,
+      "comisionCanalSnapshot": 0.008
+    },
+    "after": {
+      "clienteId": "FANTA",
+      "canalId": "ARIEL",
+      "codigo": "2",
+      "pagoUSD": 56000,
+      "estado": "Con recibo",
+      "fecha": "2026-12-16",
+      "pagadorId": "OTC",
+      "flujo": "Propia",
+      "tipoOperacion": "USDT",
+      "createdBy": "admin",
+      "id": "op_1797458318183_lxvtsw",
+      "createdAt": "2026-12-16T21:58:38.183Z",
+      "comisionClienteSnapshot": 0.008,
+      "comisionPagadorSnapshot": 0,
+      "comisionCanalSnapshot": 0.008
+    },
+    "id": "aud_1797458345316_k8qg0v",
+    "ts": "2026-12-16T21:59:05.316Z"
   }
 ]
