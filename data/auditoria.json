@@ -182,5 +182,14 @@
     "after": null,
     "id": "aud_1797458537855_rh0pci",
     "ts": "2026-12-16T22:02:17.855Z"
+  },
+  {
+    "user": "admin",
+    "module": "operaciones",
+    "action": "delete",
+    "recordId": "op_1797458318183_lxvtsw",
+    "after": null,
+    "id": "aud_1797458542123_o415ly",
+    "ts": "2026-12-16T22:02:22.123Z"
   }
 ]
