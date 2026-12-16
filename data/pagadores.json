@@ -2,7 +2,7 @@
   {
     "id": "OTC",
     "nombre": "OTC",
-    "comision": 0
+    "comision": 0.002
   },
   {
     "id": "Propia",
