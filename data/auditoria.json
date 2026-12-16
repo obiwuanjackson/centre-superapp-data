@@ -136,5 +136,25 @@
     },
     "id": "aud_1797458345316_k8qg0v",
     "ts": "2026-12-16T21:59:05.316Z"
+  },
+  {
+    "user": "admin",
+    "module": "clientes",
+    "action": "update",
+    "recordId": "ARIEL",
+    "before": {
+      "id": "ARIEL",
+      "nombre": "EMA",
+      "externa": false,
+      "comision": 0.008
+    },
+    "after": {
+      "id": "ARIEL",
+      "nombre": "EMA",
+      "externa": false,
+      "comision": 0.00425
+    },
+    "id": "aud_1797458439737_cdhjbq",
+    "ts": "2026-12-16T22:00:39.737Z"
   }
 ]
